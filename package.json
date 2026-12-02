@@ -1,0 +1,27 @@
+{
+  "name": "cloudflare-worker-web-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:worker": "wrangler dev",
+    "build": "vite build",
+    "deploy": "vite build && wrangler deploy",
+    "d1:create": "wrangler d1 create personal-website-guestbook",
+    "d1:migrate:local": "wrangler d1 migrations apply personal-website-guestbook --local",
+    "d1:migrate:remote": "wrangler d1 migrations apply personal-website-guestbook --remote",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^6.0.0",
+    "wrangler": "^4.0.0"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "linkify-it": "^6.1.0",
+    "markdown-it": "^15.0.3",
+    "obscenity": "^0.4.6",
+    "vue": "^3.0.0"
+  }
+}

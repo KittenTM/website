@@ -1,0 +1,41 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "cloudflare-worker-web-server",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-11-30",
+	"vars": {
+		"GRAVATAR_PROFILE_ID": "inquisitively2d112596c9"
+	},
+	"d1_databases": [
+		{
+			"binding": "website_db",
+			"database_name": "personal-website-guestbook",
+			"database_id": "b6716c49-377d-4f01-93ca-b782edb2aa2b",
+			"remote": true
+		}
+	],
+	"ratelimits": [
+		{
+			"name": "GUESTBOOK_RATE_LIMITER",
+			"namespace_id": "7319042",
+			"simple": {
+				"limit": 5,
+				"period": 60
+			}
+		}
+	],
+	"triggers": {
+		"crons": ["*/15 * * * *"]
+	},
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS",
+		"not_found_handling": "single-page-application",
+		"run_worker_first": [
+			"/",
+			"/index.html",
+			"/health",
+			"/api/*"
+		]
+	}
+}

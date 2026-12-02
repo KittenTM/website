@@ -1,0 +1,171 @@
+This repository was previously powered by Get.
+Get is a simple alternative to Git, allowing for faster cloning times, and automatic setup of a repository.
+Thank you for using Get! We wish to see you again.
+
+2017/01/08 - "Initial commit"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/01/21 - "style: Add centered page layout"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/02/03 - "feat: Add site title and header"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/02/17 - "スタイル: ホームページを親しみやすいデスクトップ風レイアウトに"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2017/03/02 - "feat: Add profile card"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/03/18 - "feat: Add social links"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/04/03 - "feat: Add profile card and social links"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/04/27 - "スタイル: パネルの枠線と余白を調整"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2017/05/16 - "feat: Show local weather on the home page"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/06/02 - "feat: Display current conditions"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/06/22 - "feat: Add a short daily outlook"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/07/09 - "fix: Handle unavailable weather data"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/08/11 - "feat: Add forecast location selector"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/09/05 - "機能: 札幌と大阪の天気予報に対応"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2017/10/29 - "fix: Keep narrow screens usable"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2017/12/16 - "release: Publish the first weather-focused version"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/01/04 - "refactor: Split profile and forecast panels"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/01/14 - "refactor: Separate forecast display from profile markup"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/02/02 - "feat: Add daily high and low temperatures"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/02/26 - "feat: Add precipitation chances to the outlook"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/03/17 - "fix: Improve date labels around midnight"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/04/09 - "feat: Add precipitation chances to the forecast"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/05/20 - "スタイル: 天気アイコンのデザインを統一"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2018/06/12 - "feat: Add Niigata and Kanazawa to the city list"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/07/07 - "feat: Expand the city list across Japan"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/08/24 - "feat: Add a weekly forecast view"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/09/09 - "スタイル: 小さな画面での天気予報カードを改善"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2018/10/13 - "fix: Handle missing forecast values gracefully"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/11/02 - "feat: Add weekday names to the forecast"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/11/30 - "style: Tune spacing and contrast in forecast panels"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/12/08 - "fix: Prevent long city names from overflowing"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2018/12/22 - "機能: ホームページに季節の挨拶を追加"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/01/05 - "chore: Organize weather display components"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/01/12 - "refactor: Make location changes update the forecast cleanly"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/02/01 - "feat: Add clearer loading indicators"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/02/28 - "feat: Add clearer loading and unavailable states"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/03/04 - "chore (security): Upgrade dependencies"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/03/23 - "fix: Keep the selected city visible during refresh"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/04/19 - "feat: Add regional forecast summaries"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/05/11 - "機能: 地域別予報の日付を選べるようにする"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/06/02 - "perf: Avoid unnecessary forecast refreshes"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/06/22 - "fix: Ignore outdated forecast responses"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/07/21 - "docs: Explain forecast sources and update timing"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/08/03 - "スタイル: 天気情報の提供元を見つけやすくする"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/09/08 - "style: Polish navigation and section headings"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/10/06 - "feat: Add a compact regional weather overview"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/10/18 - "機能: グループウォールにページ分けと投稿の復旧機能を追加"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/10/21 - "機能: 投稿者が自分のグループウォール投稿を編集・削除できるようにする"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/10/25 - "機能: 投稿元のIPアドレスで最近の投稿を管理できるようにする"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/10/29 - "機能: グループウォールの投稿で安全なMarkdown表示に対応"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/11/03 - "スタイル: グループウォールをサイト全体の配色に統一"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/11/10 - "機能: グループウォールに入れ子形式の返信を追加"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/11/12 - "修正: ページ移動中は背景を維持し、再読み込み時に切り替える"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/11/14 - "雑務: 生成ファイルとローカル設定をGitの追跡対象から除外"
+Authored by `Katie` (kaiyo@cubexmine.dev)
+
+2019/11/17 - "release: Wrap up the first chapter of Skyline Weather"
+Authored by `kittentm` (house-cat@cubexmine.dev)
+
+2019/12/14 - "chore: Archive the first design iteration"
+Authored by `kittentm` (house-cat@cubexmine.dev)

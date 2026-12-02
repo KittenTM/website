@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 40">
+  <defs>
+    <linearGradient id="pin" x2="0" y2="1">
+      <stop stop-color="#e84f42"/>
+      <stop offset="1" stop-color="#b72827"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 2a13 13 0 0 0-13 13c0 9 13 23 13 23s13-14 13-23A13 13 0 0 0 16 2Z" fill="url(#pin)" stroke="#92201f" stroke-width="1.5"/>
+  <circle cx="16" cy="15" r="5" fill="#fff" stroke="#9e2925" stroke-width="1.5"/>
+</svg>

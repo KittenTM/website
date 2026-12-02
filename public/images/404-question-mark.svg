@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="140" viewBox="0 0 100 140" fill="none">
+  <defs>
+    <linearGradient id="question" x1="25" y1="8" x2="78" y2="124" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8514C"/>
+      <stop offset="1" stop-color="#A92E37"/>
+    </linearGradient>
+  </defs>
+  <path d="M22 37C22 18 38 8 55 8c19 0 31 12 31 29 0 16-9 25-23 36-12 9-17 17-17 30" stroke="url(#question)" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="46" cy="124" r="8" fill="#A92E37"/>
+</svg>

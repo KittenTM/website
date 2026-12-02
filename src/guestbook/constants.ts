@@ -1,0 +1,3 @@
+export const MAX_GUESTBOOK_NAME_LENGTH = 40;
+export const MAX_GUESTBOOK_MESSAGE_LENGTH = 500;
+export const MAX_GUESTBOOK_ENTRIES = 50;
