@@ -749,9 +749,11 @@ describe("web server", () => {
 
   it("fetches and sanitizes the public Gravatar profile", async () => {
     let requestedUrl: URL | undefined;
+    let requestedHeaders: Headers | undefined;
     const fetchSpy = spyOn(globalThis, "fetch");
-    fetchSpy.mockImplementation((input: RequestInfo | URL) => {
+    fetchSpy.mockImplementation((input: RequestInfo | URL, init?: RequestInit) => {
       requestedUrl = new URL(input instanceof Request ? input.url : input.toString());
+      requestedHeaders = new Headers(init?.headers);
       return Promise.resolve(
         Response.json({
           entry: [
@@ -792,6 +794,9 @@ describe("web server", () => {
       expect(result.headers.get("Cache-Control")).toBe("public, max-age=300");
       expect(requestedUrl?.href).toBe(
         "https://en.gravatar.com/inquisitively2d112596c9.json",
+      );
+      expect(requestedHeaders?.get("User-Agent")).toBe(
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
       );
       expect(await result.json()).toEqual({
         aboutMe: "Profile biography",

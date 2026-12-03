@@ -4,6 +4,8 @@ import { parseGravatarProfile } from "./parse";
 import type { GravatarProfile } from "../../types/gravatar";
 
 const GRAVATAR_PROFILE_API_URL = "https://en.gravatar.com";
+const GRAVATAR_USER_AGENT =
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0";
 
 export async function fetchGravatarProfile(
   env: Env,
@@ -15,6 +17,7 @@ export async function fetchGravatarProfile(
 
   const response = await fetch(
     `${GRAVATAR_PROFILE_API_URL}/${encodeURIComponent(profileId)}.json`,
+    { headers: { "User-Agent": GRAVATAR_USER_AGENT } },
   );
   if (!response.ok) {
     throw new Error(`Gravatar returned HTTP ${response.status}.`);
