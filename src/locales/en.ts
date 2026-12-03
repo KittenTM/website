@@ -94,7 +94,7 @@ export const en = {
   holidayCountdownMinutes: "Minutes",
   holidayCountdownToday: "Merry Christmas!",
   holidayCountdownTodayMessage: "Wishing you a warm day full of joy and good company.",
-  holidayCountdownNote: "Put the kettle on, find your coziest blanket, and enjoy the little things.", // can you tell I fucking LOVE christmas???????/
+  holidayCountdownNote: "Put the kettle on, find your coziest blanket, and enjoy the little things.", // can you tell I fucking LOVE christmas???????
   cozyCornerTitle: "The Cozy Corner",
   cozyCornerSubtitle: "Nothing to do? Change that by clicking on the button.",
   cozyCornerInitial: "????????????????????????????",
