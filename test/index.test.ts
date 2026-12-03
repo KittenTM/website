@@ -843,12 +843,16 @@ describe("web server", () => {
       { cf: { country: "US" } },
     );
     const requestedUrls: URL[] = [];
+    let observanceHeaders: Headers | undefined;
     const fetchSpy = spyOn(globalThis, "fetch");
-    fetchSpy.mockImplementation((input: RequestInfo | URL) => {
+    fetchSpy.mockImplementation((input: RequestInfo | URL, init?: RequestInit) => {
       const url = new URL(
         input instanceof Request ? input.url : input.toString(),
       );
       requestedUrls.push(url);
+      if (url.hostname === "www.daysoftheyear.com") {
+        observanceHeaders = new Headers(init?.headers);
+      }
       if (url.hostname === "date.nager.at") {
         return Promise.resolve(
           Response.json([
@@ -880,6 +884,9 @@ describe("web server", () => {
       );
       expect(requestedUrls.map((url) => url.href)).toContain(
         "https://www.daysoftheyear.com/rss/",
+      );
+      expect(observanceHeaders?.get("User-Agent")).toBe(
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
       );
       expect(await result.json()).toEqual({
         observances: [

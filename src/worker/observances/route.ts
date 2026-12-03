@@ -11,6 +11,8 @@ import {
 
 const NAGER_HOLIDAYS_URL = "https://date.nager.at/api/v3/PublicHolidays";
 const DAYS_OF_THE_YEAR_RSS_URL = "https://www.daysoftheyear.com/rss/";
+const UPSTREAM_USER_AGENT =
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0";
 
 async function getNationalHolidays(
   date: string,
@@ -36,7 +38,10 @@ async function getNationalHolidays(
 
 async function getInformalObservances(): Promise<string[]> {
   const response = await fetch(DAYS_OF_THE_YEAR_RSS_URL, {
-    headers: { Accept: "application/rss+xml, application/xml, text/xml" },
+    headers: {
+      Accept: "application/rss+xml, application/xml, text/xml",
+      "User-Agent": UPSTREAM_USER_AGENT,
+    },
   });
   if (!response.ok) {
     throw new Error(`Days Of The Year returned HTTP ${response.status}.`);
